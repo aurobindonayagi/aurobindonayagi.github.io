@@ -9,29 +9,28 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet"/>
 <style>
   :root {
-    --bg:        #f5ede0;
-    --surface:   #ede3d4;
-    --surface2:  #e2d5c3;
-    --dark:      #2d2010;
-    --dark2:     #1a1208;
-    --border:    #d4c4ae;
-    --text:      #2d2010;
-    --muted:     #7a6a54;
-    --muted2:    #a8957c;
-    --accent:    #b87040;
+    --bg: #f5ede0;
+    --surface: #ede3d4;
+    --surface2: #e2d5c3;
+    --dark: #2d2010;
+    --dark2: #1a1208;
+    --border: #d4c4ae;
+    --text: #2d2010;
+    --muted: #7a6a54;
+    --muted2: #a8957c;
+    --accent: #b87040;
     --accent-bg: rgba(184,112,64,0.10);
     --accent-bd: rgba(184,112,64,0.30);
-    --green:     #3a7d55;
-    --green-bg:  rgba(58,125,85,0.10);
-    --green-bd:  rgba(58,125,85,0.30);
-    --red:       #b84040;
-    --red-bg:    rgba(184,64,64,0.08);
-    --red-bd:    rgba(184,64,64,0.25);
-  }
+    --green: #3a7d55;
+    --green-bg: rgba(58,125,85,0.10);
+    --green-bd: rgba(58,125,85,0.30);
+    --red: #b84040;
+    --red-bg: rgba(184,64,64,0.08);
+    --red-bd: rgba(184,64,64,0.25);
+}
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
   body { background: var(--bg); color: var(--text); font-family: 'Inter', sans-serif; font-weight: 400; line-height: 1.7; overflow-x: hidden; }
-
   /* ── NAV ── */
   nav {
     position: fixed; top: 0; left: 0; right: 0; z-index: 100;
@@ -40,212 +39,219 @@
     background: rgba(245,237,224,0.95);
     backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--border);
-  }
-  .nav-name { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--accent); font-weight: 700; }
-  .nav-links { display: flex; gap: 2rem; }
-  .nav-links a { font-size: 0.82rem; font-weight: 500; color: var(--muted); text-decoration: none; transition: color 0.2s; }
-  .nav-links a:hover { color: var(--accent); }
-
+}
+.nav-name { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--accent); font-weight: 700; }
+.nav-links { display: flex; gap: 2rem; }
+.nav-links a { font-size: 0.82rem; font-weight: 500; color: var(--muted); text-decoration: none; transition: color 0.2s; }
+.nav-links a:hover { color: var(--accent); }
   /* ── SECTIONS ── */
   section { padding: 5rem 5rem; max-width: 1100px; margin: 0 auto; }
-  .section-label { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.5rem; }
-  .section-title { font-family: 'Playfair Display', serif; font-size: 2.2rem; color: var(--dark); margin-bottom: 2rem; line-height: 1.25; }
+.section-label { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.5rem; }
+.section-title { font-family: 'Playfair Display', serif; font-size: 2.2rem; color: var(--dark); margin-bottom: 2rem; line-height: 1.25; }
   hr.divider { border: none; border-top: 1px solid var(--border); max-width: 1100px; margin: 0 auto; }
-
   /* ── HERO ── */
-  .hero {
+.hero {
     min-height: 100vh; display: flex; flex-direction: column; justify-content: center;
     padding: 9rem 5rem 5rem; max-width: 100%;
-  }
-  .hero-badge { display: inline-flex; align-items: center; gap: 0.5rem; background: var(--accent-bg); border: 1px solid var(--accent-bd); border-radius: 999px; padding: 0.35rem 1rem; font-size: 0.78rem; font-weight: 500; color: var(--accent); margin-bottom: 2rem; }
-  .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1.15; color: var(--dark); max-width: 700px; margin-bottom: 1.5rem; }
-  .hero h1 em { font-style: italic; color: var(--accent); }
-  .hero p { font-size: 1.05rem; color: var(--muted); max-width: 560px; margin-bottom: 2.5rem; }
-  .hero-pills { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 3rem; }
-  .pill { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 0.6rem 1rem; font-size: 0.82rem; }
-  .pill strong { color: var(--accent); display: block; font-size: 0.88rem; }
-  .hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
-  .btn { display: inline-block; padding: 0.75rem 1.75rem; border-radius: 8px; font-size: 0.88rem; font-weight: 600; text-decoration: none; transition: all 0.2s; }
-  .btn-accent { background: var(--accent); color: #fff; }
-  .btn-accent:hover { background: #9a5c30; }
-  .btn-ghost { background: transparent; border: 1.5px solid var(--border); color: var(--dark); }
-  .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
-
+    background: linear-gradient(135deg, #f5ede0 0%, #f0e2cd 45%, #ecd9bd 100%);
+    position: relative;
+    overflow: hidden;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    top: -20%; right: -10%;
+    width: 60%; height: 140%;
+    background: radial-gradient(circle, rgba(184,112,64,0.16) 0%, rgba(184,112,64,0) 70%);
+    pointer-events: none;
+}
+.hero-badge { display: inline-flex; align-items: center; gap: 0.5rem; background: var(--accent-bg); border: 1px solid var(--accent-bd); border-radius: 999px; padding: 0.35rem 1rem; font-size: 0.78rem; font-weight: 500; color: var(--accent); margin-bottom: 2rem; position: relative; z-index: 1; }
+.hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1.15; color: var(--dark); max-width: 700px; margin-bottom: 1.5rem; position: relative; z-index: 1; }
+.hero h1 em { font-style: italic; background: linear-gradient(120deg, #b87040, #d68a4e); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero p { font-size: 1.05rem; color: var(--muted); max-width: 560px; margin-bottom: 2.5rem; position: relative; z-index: 1; }
+.hero-pills { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 3rem; position: relative; z-index: 1; }
+.pill { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 0.6rem 1rem; font-size: 0.82rem; }
+.pill strong { color: var(--accent); display: block; font-size: 0.88rem; }
+.hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; position: relative; z-index: 1; }
+.btn { display: inline-block; padding: 0.75rem 1.75rem; border-radius: 8px; font-size: 0.88rem; font-weight: 600; text-decoration: none; transition: all 0.2s; }
+.btn-accent { background: linear-gradient(120deg, #b87040, #cf7f4a); color: #fff; }
+.btn-accent:hover { background: #9a5c30; }
+.btn-ghost { background: transparent; border: 1.5px solid var(--border); color: var(--dark); }
+.btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
   /* ── ABOUT ── */
-  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
-  .about-quote { font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.05rem; color: var(--muted); border-left: 3px solid var(--accent); padding-left: 1.25rem; margin-bottom: 1.5rem; }
-  .about-body p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1rem; }
-  .about-panel { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.75rem; }
-  .about-panel h4 { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem; }
-  .about-info li { list-style: none; display: flex; gap: 0.5rem; font-size: 0.88rem; color: var(--muted); margin-bottom: 0.5rem; }
-  .about-info a { color: var(--accent); text-decoration: none; }
-  .status-badge { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.8rem; font-weight: 500; padding: 0.3rem 0.75rem; border-radius: 999px; margin-top: 0.5rem; }
-  .status-green { background: var(--green-bg); border: 1px solid var(--green-bd); color: var(--green); }
-  .status-accent { background: var(--accent-bg); border: 1px solid var(--accent-bd); color: var(--accent); }
-
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+.about-quote { font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.05rem; color: var(--muted); border-left: 3px solid var(--accent); padding-left: 1.25rem; margin-bottom: 1.5rem; }
+.about-body p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1rem; }
+.about-panel { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.75rem; }
+.about-panel h4 { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem; }
+.about-info li { list-style: none; display: flex; gap: 0.5rem; font-size: 0.88rem; color: var(--muted); margin-bottom: 0.5rem; }
+.about-info a { color: var(--accent); text-decoration: none; }
+.status-badge { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.8rem; font-weight: 500; padding: 0.3rem 0.75rem; border-radius: 999px; margin-top: 0.5rem; }
+.status-green { background: var(--green-bg); border: 1px solid var(--green-bd); color: var(--green); }
+.status-accent { background: var(--accent-bg); border: 1px solid var(--accent-bd); color: var(--accent); }
   /* ── SKILLS ── */
-  .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
-  .skill-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; }
-  .skill-card h4 { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem; }
-  .skill-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
-  .tag { background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 0.2rem 0.6rem; font-size: 0.78rem; color: var(--muted); }
-
+.skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.skill-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; }
+.skill-card h4 { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem; }
+.skill-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.tag { background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 0.2rem 0.6rem; font-size: 0.78rem; color: var(--muted); }
   /* ── EXPERIENCE ── */
-  .exp-list { display: flex; flex-direction: column; gap: 1.75rem; }
-  .exp-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.75rem; }
-  .exp-card.current { border-color: var(--accent-bd); background: var(--accent-bg); }
-  .exp-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.25rem; flex-wrap: wrap; gap: 0.5rem; }
-  .exp-title { font-weight: 700; font-size: 1rem; color: var(--dark); }
-  .exp-date { font-size: 0.78rem; font-weight: 500; color: var(--muted); background: var(--surface2); border: 1px solid var(--border); border-radius: 999px; padding: 0.2rem 0.75rem; white-space: nowrap; }
-  .exp-company { font-size: 0.88rem; color: var(--accent); font-weight: 500; margin-bottom: 0.5rem; }
-  .exp-sub { font-size: 0.82rem; color: var(--muted); font-style: italic; margin-bottom: 1rem; }
-  .exp-bullets { list-style: none; display: flex; flex-direction: column; gap: 0.4rem; }
-  .exp-bullets li { font-size: 0.88rem; color: var(--muted); padding-left: 1.1rem; position: relative; }
-  .exp-bullets li::before { content: "→"; position: absolute; left: 0; color: var(--accent); font-size: 0.78rem; top: 0.1rem; }
-  .exp-kpis { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
-  .kpi { background: var(--bg); border: 1px solid var(--accent-bd); border-radius: 8px; padding: 0.5rem 0.9rem; text-align: center; }
-  .kpi-val { font-size: 1.1rem; font-weight: 700; color: var(--accent); display: block; }
-  .kpi-label { font-size: 0.7rem; color: var(--muted); }
-
+.exp-list { display: flex; flex-direction: column; gap: 1.75rem; }
+.exp-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.75rem; }
+.exp-card.current { border-color: var(--accent-bd); background: var(--accent-bg); }
+.exp-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.25rem; flex-wrap: wrap; gap: 0.5rem; }
+.exp-title { font-weight: 700; font-size: 1rem; color: var(--dark); }
+.exp-date { font-size: 0.78rem; font-weight: 500; color: var(--muted); background: var(--surface2); border: 1px solid var(--border); border-radius: 999px; padding: 0.2rem 0.75rem; white-space: nowrap; }
+.exp-company { font-size: 0.88rem; color: var(--accent); font-weight: 500; margin-bottom: 0.5rem; }
+.exp-sub { font-size: 0.82rem; color: var(--muted); font-style: italic; margin-bottom: 1rem; }
+.exp-bullets { list-style: none; display: flex; flex-direction: column; gap: 0.4rem; }
+.exp-bullets li { font-size: 0.88rem; color: var(--muted); padding-left: 1.1rem; position: relative; }
+.exp-bullets li::before { content: "→"; position: absolute; left: 0; color: var(--accent); font-size: 0.78rem; top: 0.1rem; }
+.exp-kpis { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
+.kpi { background: var(--bg); border: 1px solid var(--accent-bd); border-radius: 8px; padding: 0.5rem 0.9rem; text-align: center; }
+.kpi-val { font-size: 1.1rem; font-weight: 700; color: var(--accent); display: block; }
+.kpi-label { font-size: 0.7rem; color: var(--muted); }
   /* ── CASE STUDY ── */
-  .casestudy-hero { background: var(--dark); border-radius: 16px; padding: 2.5rem; margin-bottom: 2rem; }
-  .casestudy-hero h3 { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: #fff; margin-bottom: 0.5rem; }
-  .casestudy-hero p { color: rgba(255,255,255,0.65); font-size: 0.9rem; margin-bottom: 1.5rem; }
-  .casestudy-badge { display: inline-block; background: rgba(184,112,64,0.3); border: 1px solid rgba(184,112,64,0.5); color: #e8a06a; border-radius: 6px; padding: 0.2rem 0.75rem; font-size: 0.75rem; font-weight: 600; margin-bottom: 1rem; }
-  .cs-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
-  .cs-kpi { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.1); border-radius: 10px; padding: 1rem; text-align: center; }
-  .cs-kpi-val { font-size: 1.4rem; font-weight: 700; color: var(--accent); display: block; }
-  .cs-kpi-label { font-size: 0.72rem; color: rgba(255,255,255,0.5); }
-  .cs-tabs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; margin-bottom: 2rem; }
-  .cs-tab { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; }
-  .cs-tab-icon { font-size: 1.3rem; margin-bottom: 0.5rem; }
-  .cs-tab h4 { font-size: 0.85rem; font-weight: 700; color: var(--dark); margin-bottom: 0.75rem; }
-  .cs-tab ul { list-style: none; }
-  .cs-tab ul li { font-size: 0.82rem; color: var(--muted); padding-left: 1rem; position: relative; margin-bottom: 0.3rem; }
-  .cs-tab ul li::before { content: "·"; position: absolute; left: 0; color: var(--accent); }
-  .roadmap { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
-  .roadmap-phase { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem; }
-  .roadmap-phase h5 { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 0.25rem; }
-  .roadmap-phase .phase-title { font-size: 0.88rem; font-weight: 600; color: var(--dark); margin-bottom: 0.75rem; }
-  .roadmap-phase ul { list-style: none; }
-  .roadmap-phase ul li { font-size: 0.78rem; color: var(--muted); padding-left: 0.9rem; position: relative; margin-bottom: 0.25rem; }
-  .roadmap-phase ul li::before { content: "·"; position: absolute; left: 0; color: var(--accent); }
-  .kpi-row { display: grid; grid-template-columns: repeat(4,1fr); gap: 1rem; margin-top: 1.5rem; }
-  .kpi-box { background: var(--dark); border-radius: 10px; padding: 1rem; text-align: center; }
-  .kpi-box-val { font-size: 1.3rem; font-weight: 700; color: var(--accent); display: block; }
-  .kpi-box-label { font-size: 0.7rem; color: rgba(255,255,255,0.5); }
-
+.casestudy-hero { background: var(--dark); border-radius: 16px; padding: 2.5rem; margin-bottom: 2rem; }
+.casestudy-hero h3 { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: #fff; margin-bottom: 0.5rem; }
+.casestudy-hero p { color: rgba(255,255,255,0.65); font-size: 0.9rem; margin-bottom: 1.5rem; }
+.casestudy-badge { display: inline-block; background: rgba(184,112,64,0.3); border: 1px solid rgba(184,112,64,0.5); color: #e8a06a; border-radius: 6px; padding: 0.2rem 0.75rem; font-size: 0.75rem; font-weight: 600; margin-bottom: 1rem; }
+.cs-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.cs-kpi { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.1); border-radius: 10px; padding: 1rem; text-align: center; }
+.cs-kpi-val { font-size: 1.4rem; font-weight: 700; color: var(--accent); display: block; }
+.cs-kpi-label { font-size: 0.72rem; color: rgba(255,255,255,0.5); }
+.cs-tabs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; margin-bottom: 2rem; }
+.cs-tab { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; }
+.cs-tab-icon { font-size: 1.3rem; margin-bottom: 0.5rem; }
+.cs-tab h4 { font-size: 0.85rem; font-weight: 700; color: var(--dark); margin-bottom: 0.75rem; }
+.cs-tab ul { list-style: none; }
+.cs-tab ul li { font-size: 0.82rem; color: var(--muted); padding-left: 1rem; position: relative; margin-bottom: 0.3rem; }
+.cs-tab ul li::before { content: "·"; position: absolute; left: 0; color: var(--accent); }
+.roadmap { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.roadmap-phase { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem; }
+.roadmap-phase h5 { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 0.25rem; }
+.roadmap-phase .phase-title { font-size: 0.88rem; font-weight: 600; color: var(--dark); margin-bottom: 0.75rem; }
+.roadmap-phase ul { list-style: none; }
+.roadmap-phase ul li { font-size: 0.78rem; color: var(--muted); padding-left: 0.9rem; position: relative; margin-bottom: 0.25rem; }
+.roadmap-phase ul li::before { content: "·"; position: absolute; left: 0; color: var(--accent); }
+.kpi-row { display: grid; grid-template-columns: repeat(4,1fr); gap: 1rem; margin-top: 1.5rem; }
+.kpi-box { background: var(--dark); border-radius: 10px; padding: 1rem; text-align: center; }
+.kpi-box-val { font-size: 1.3rem; font-weight: 700; color: var(--accent); display: block; }
+.kpi-box-label { font-size: 0.7rem; color: rgba(255,255,255,0.5); }
   /* ── GRINDHAUS AUDIT ── */
-  .audit-hero { background: var(--dark); border-radius: 16px; padding: 2.5rem; margin-bottom: 2rem; }
-  .audit-hero h3 { font-family: 'Playfair Display', serif; font-size: 1.4rem; color: #fff; margin-bottom: 0.5rem; }
-  .audit-hero p { color: rgba(255,255,255,0.6); font-size: 0.88rem; }
-  .audit-badge { display: inline-block; background: rgba(58,125,85,0.25); border: 1px solid rgba(58,125,85,0.4); color: #6bbf90; border-radius: 6px; padding: 0.2rem 0.75rem; font-size: 0.75rem; font-weight: 600; margin-bottom: 1rem; }
-  .strengths-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 0.75rem; margin-bottom: 1.5rem; }
-  .strength-item { background: var(--green-bg); border: 1px solid var(--green-bd); border-radius: 8px; padding: 0.6rem 1rem; font-size: 0.83rem; color: var(--green); }
-  .issues-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 1rem; margin-bottom: 1.5rem; }
-  .issue-card { background: var(--red-bg); border: 1px solid var(--red-bd); border-radius: 10px; padding: 1.25rem; }
-  .issue-icon { font-size: 1.2rem; margin-bottom: 0.4rem; }
-  .issue-card h4 { font-size: 0.82rem; font-weight: 700; color: var(--red); margin-bottom: 0.4rem; }
-  .issue-card p { font-size: 0.78rem; color: var(--muted); }
-  .kw-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
-  .kw-chip { background: var(--accent-bg); border: 1px solid var(--accent-bd); border-radius: 6px; padding: 0.25rem 0.7rem; font-size: 0.78rem; color: var(--accent); font-weight: 500; }
-  .action-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 1rem; margin-bottom: 1.5rem; }
-  .action-phase { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem; }
-  .action-phase h5 { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 0.5rem; }
-  .action-phase ul { list-style: none; }
-  .action-phase ul li { font-size: 0.78rem; color: var(--muted); padding-left: 0.9rem; position: relative; margin-bottom: 0.3rem; }
-  .action-phase ul li::before { content: "·"; position: absolute; left: 0; color: var(--accent); }
-  .audit-table { width: 100%; border-collapse: collapse; font-size: 0.83rem; }
-  .audit-table th { background: var(--dark); color: rgba(255,255,255,0.7); font-weight: 600; padding: 0.6rem 1rem; text-align: left; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; }
-  .audit-table td { padding: 0.6rem 1rem; border-bottom: 1px solid var(--border); color: var(--muted); }
-  .audit-table tr:last-child td { border-bottom: none; }
-
+.audit-hero { background: var(--dark); border-radius: 16px; padding: 2.5rem; margin-bottom: 2rem; }
+.audit-hero h3 { font-family: 'Playfair Display', serif; font-size: 1.4rem; color: #fff; margin-bottom: 0.5rem; }
+.audit-hero p { color: rgba(255,255,255,0.6); font-size: 0.88rem; }
+.audit-badge { display: inline-block; background: rgba(58,125,85,0.25); border: 1px solid rgba(58,125,85,0.4); color: #6bbf90; border-radius: 6px; padding: 0.2rem 0.75rem; font-size: 0.75rem; font-weight: 600; margin-bottom: 1rem; }
+.strengths-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 0.75rem; margin-bottom: 1.5rem; }
+.strength-item { background: var(--green-bg); border: 1px solid var(--green-bd); border-radius: 8px; padding: 0.6rem 1rem; font-size: 0.83rem; color: var(--green); }
+.issues-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 1rem; margin-bottom: 1.5rem; }
+.issue-card { background: var(--red-bg); border: 1px solid var(--red-bd); border-radius: 10px; padding: 1.25rem; }
+.issue-icon { font-size: 1.2rem; margin-bottom: 0.4rem; }
+.issue-card h4 { font-size: 0.82rem; font-weight: 700; color: var(--red); margin-bottom: 0.4rem; }
+.issue-card p { font-size: 0.78rem; color: var(--muted); }
+.kw-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+.kw-chip { background: var(--accent-bg); border: 1px solid var(--accent-bd); border-radius: 6px; padding: 0.25rem 0.7rem; font-size: 0.78rem; color: var(--accent); font-weight: 500; }
+.action-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 1rem; margin-bottom: 1.5rem; }
+.action-phase { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem; }
+.action-phase h5 { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 0.5rem; }
+.action-phase ul { list-style: none; }
+.action-phase ul li { font-size: 0.78rem; color: var(--muted); padding-left: 0.9rem; position: relative; margin-bottom: 0.3rem; }
+.action-phase ul li::before { content: "·"; position: absolute; left: 0; color: var(--accent); }
+.audit-table { width: 100%; border-collapse: collapse; font-size: 0.83rem; }
+.audit-table th { background: var(--dark); color: rgba(255,255,255,0.7); font-weight: 600; padding: 0.6rem 1rem; text-align: left; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; }
+.audit-table td { padding: 0.6rem 1rem; border-bottom: 1px solid var(--border); color: var(--muted); }
+.audit-table tr:last-child td { border-bottom: none; }
   /* ── PROJECTS ── */
-  .projects-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
-  .project-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
-  .project-card-header { background: var(--dark); padding: 1.5rem; }
-  .project-card-header h3 { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: #fff; margin-bottom: 0.4rem; }
-  .project-card-header p { font-size: 0.82rem; color: rgba(255,255,255,0.55); }
-  .project-card-body { padding: 1.5rem; }
-  .project-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.75rem; }
-  .proj-tag { background: var(--accent-bg); border: 1px solid var(--accent-bd); border-radius: 5px; padding: 0.15rem 0.55rem; font-size: 0.72rem; font-weight: 600; color: var(--accent); }
-  .project-desc { font-size: 0.85rem; color: var(--muted); margin-bottom: 1rem; }
-  .project-kpis { display: grid; grid-template-columns: repeat(2,1fr); gap: 0.5rem; margin-bottom: 1rem; }
-  .proj-kpi { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 0.5rem 0.75rem; text-align: center; }
-  .proj-kpi-val { font-size: 1rem; font-weight: 700; color: var(--accent); display: block; }
-  .proj-kpi-label { font-size: 0.68rem; color: var(--muted); }
-  .ga-rows { margin-top: 1rem; }
-  .ga-row { display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; padding: 0.35rem 0; border-bottom: 1px solid var(--border); }
-  .ga-row:last-child { border-bottom: none; }
-  .ga-row .ga-page { color: var(--muted); }
-  .ga-row .ga-val { font-weight: 600; color: var(--dark); }
-  .proj-link { display: inline-block; font-size: 0.82rem; font-weight: 600; color: var(--accent); text-decoration: none; }
-  .proj-link:hover { text-decoration: underline; }
-
+.projects-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.project-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+.project-card-header { background: var(--dark); padding: 1.5rem; }
+.project-card-header h3 { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: #fff; margin-bottom: 0.4rem; }
+.project-card-header p { font-size: 0.82rem; color: rgba(255,255,255,0.55); }
+.project-card-body { padding: 1.5rem; }
+.project-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.75rem; }
+.proj-tag { background: var(--accent-bg); border: 1px solid var(--accent-bd); border-radius: 5px; padding: 0.15rem 0.55rem; font-size: 0.72rem; font-weight: 600; color: var(--accent); }
+.project-desc { font-size: 0.85rem; color: var(--muted); margin-bottom: 1rem; }
+.project-kpis { display: grid; grid-template-columns: repeat(2,1fr); gap: 0.5rem; margin-bottom: 1rem; }
+.proj-kpi { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 0.5rem 0.75rem; text-align: center; }
+.proj-kpi-val { font-size: 1rem; font-weight: 700; color: var(--accent); display: block; }
+.proj-kpi-label { font-size: 0.68rem; color: var(--muted); }
+.ga-rows { margin-top: 1rem; }
+.ga-row { display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; padding: 0.35rem 0; border-bottom: 1px solid var(--border); }
+.ga-row:last-child { border-bottom: none; }
+.ga-row .ga-page { color: var(--muted); }
+.ga-row .ga-val { font-weight: 600; color: var(--dark); }
+.proj-link { display: inline-block; font-size: 0.82rem; font-weight: 600; color: var(--accent); text-decoration: none; }
+.proj-link:hover { text-decoration: underline; }
   /* ── ARTICLE ── */
-  .article-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
-  .article-card-top { background: var(--dark); padding: 2rem; }
-  .article-card-top h3 { font-family: 'Playfair Display', serif; font-size: 1.2rem; color: #fff; margin-bottom: 0.4rem; }
-  .article-card-top p { font-size: 0.83rem; color: rgba(255,255,255,0.55); }
-  .article-body { padding: 1.75rem; }
-  .article-meta { font-size: 0.78rem; color: var(--muted); margin-bottom: 1rem; }
-  .article-desc { font-size: 0.88rem; color: var(--muted); margin-bottom: 1.25rem; }
-  .article-kpis { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.25rem; }
-  .art-kpi { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 0.5rem 0.9rem; text-align: center; }
-  .art-kpi-val { font-size: 1rem; font-weight: 700; color: var(--accent); display: block; }
-  .art-kpi-label { font-size: 0.68rem; color: var(--muted); }
-
+.article-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+.article-card-top { background: var(--dark); padding: 2rem; }
+.article-card-top h3 { font-family: 'Playfair Display', serif; font-size: 1.2rem; color: #fff; margin-bottom: 0.4rem; }
+.article-card-top p { font-size: 0.83rem; color: rgba(255,255,255,0.55); }
+.article-body { padding: 1.75rem; }
+.article-meta { font-size: 0.78rem; color: var(--muted); margin-bottom: 1rem; }
+.article-desc { font-size: 0.88rem; color: var(--muted); margin-bottom: 1.25rem; }
+.article-kpis { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.25rem; }
+.art-kpi { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 0.5rem 0.9rem; text-align: center; }
+.art-kpi-val { font-size: 1rem; font-weight: 700; color: var(--accent); display: block; }
+.art-kpi-label { font-size: 0.68rem; color: var(--muted); }
   /* ── SHORTS ADS ── */
-  .shorts-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; }
-  .short-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
-  .short-thumb { position: relative; aspect-ratio: 9/16; overflow: hidden; }
-  .short-thumb img { width: 100%; height: 100%; object-fit: cover; }
-  .short-play { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.35); }
-  .short-play svg { width: 48px; height: 48px; fill: #fff; opacity: 0.9; }
-  .short-info { padding: 1rem; }
-  .short-badge { font-size: 0.68rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 0.3rem; }
-  .short-title { font-size: 0.85rem; font-weight: 600; color: var(--dark); margin-bottom: 0.3rem; }
-  .short-desc { font-size: 0.78rem; color: var(--muted); margin-bottom: 0.75rem; }
-  .short-watch { display: inline-block; font-size: 0.78rem; font-weight: 600; color: var(--accent); text-decoration: none; }
-  .canva-note { display: flex; gap: 0.75rem; align-items: flex-start; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 1rem 1.25rem; margin-top: 1.5rem; font-size: 0.83rem; color: var(--muted); }
-
+.shorts-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; }
+.short-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+.short-thumb { position: relative; aspect-ratio: 9/16; overflow: hidden; }
+.short-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.short-play { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.35); }
+.short-play svg { width: 48px; height: 48px; fill: #fff; opacity: 0.9; }
+.short-info { padding: 1rem; }
+.short-badge { font-size: 0.68rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 0.3rem; }
+.short-title { font-size: 0.85rem; font-weight: 600; color: var(--dark); margin-bottom: 0.3rem; }
+.short-desc { font-size: 0.78rem; color: var(--muted); margin-bottom: 0.75rem; }
+.short-watch { display: inline-block; font-size: 0.78rem; font-weight: 600; color: var(--accent); text-decoration: none; }
+.canva-note { display: flex; gap: 0.75rem; align-items: flex-start; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 1rem 1.25rem; margin-top: 1.5rem; font-size: 0.83rem; color: var(--muted); }
+  /* ── SOCIAL CONTENT SECTION ── */
+.social-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 1.5rem; margin-bottom: 1.5rem; }
+.social-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; }
+.social-card-icon { font-size: 1.3rem; margin-bottom: 0.6rem; }
+.social-card h4 { font-size: 0.9rem; font-weight: 700; color: var(--dark); margin-bottom: 0.6rem; }
+.social-card p { font-size: 0.85rem; color: var(--muted); }
+.social-card ul { list-style: none; margin-top: 0.5rem; }
+.social-card ul li { font-size: 0.82rem; color: var(--muted); padding-left: 1rem; position: relative; margin-bottom: 0.3rem; }
+.social-card ul li::before { content: "→"; position: absolute; left: 0; color: var(--accent); font-size: 0.75rem; }
+.lang-badges { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1rem; }
+.lang-badge { background: var(--dark); color: #fff; border-radius: 999px; padding: 0.4rem 1rem; font-size: 0.8rem; font-weight: 600; }
   /* ── EDUCATION ── */
-  .edu-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 1.25rem; margin-bottom: 2rem; }
-  .edu-card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem; position: relative; }
-  .edu-degree { font-weight: 700; font-size: 0.9rem; color: var(--dark); margin-bottom: 0.25rem; }
-  .edu-school { font-size: 0.83rem; color: var(--muted); margin-bottom: 0.25rem; }
-  .edu-year { font-size: 0.78rem; color: var(--muted2); }
-  .edu-badge { position: absolute; top: 1rem; right: 1rem; background: var(--green-bg); border: 1px solid var(--green-bd); color: var(--green); border-radius: 6px; padding: 0.15rem 0.6rem; font-size: 0.75rem; font-weight: 600; }
-  .cert-row { display: flex; flex-direction: column; gap: 0.5rem; }
-  .cert { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 0.75rem 1rem; font-size: 0.83rem; color: var(--muted); display: flex; justify-content: space-between; }
-  .cert strong { color: var(--dark); }
-
+.edu-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 1.25rem; margin-bottom: 2rem; }
+.edu-card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem; position: relative; }
+.edu-degree { font-weight: 700; font-size: 0.9rem; color: var(--dark); margin-bottom: 0.25rem; }
+.edu-school { font-size: 0.83rem; color: var(--muted); margin-bottom: 0.25rem; }
+.edu-year { font-size: 0.78rem; color: var(--muted2); }
+.edu-badge { position: absolute; top: 1rem; right: 1rem; background: var(--green-bg); border: 1px solid var(--green-bd); color: var(--green); border-radius: 6px; padding: 0.15rem 0.6rem; font-size: 0.75rem; font-weight: 600; }
+.cert-row { display: flex; flex-direction: column; gap: 0.5rem; }
+.cert { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 0.75rem 1rem; font-size: 0.83rem; color: var(--muted); display: flex; justify-content: space-between; }
+.cert strong { color: var(--dark); }
   /* ── CONTACT ── */
   #contact { background: var(--dark); border-radius: 20px; text-align: center; padding: 5rem 3rem; max-width: 1100px; margin: 3rem auto; }
   #contact .section-label { color: rgba(184,112,64,0.8); }
   #contact h2 { font-family: 'Playfair Display', serif; font-size: 2rem; color: #fff; margin-bottom: 1rem; line-height: 1.3; }
   #contact p { color: rgba(255,255,255,0.55); font-size: 0.95rem; margin-bottom: 2rem; }
-  .contact-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
-  .btn-primary { background: var(--accent); color: #fff; }
-  .btn-outline { background: transparent; border: 1.5px solid rgba(255,255,255,0.25); color: #fff; }
-  .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
-
+.contact-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+.btn-primary { background: var(--accent); color: #fff; }
+.btn-outline { background: transparent; border: 1.5px solid rgba(255,255,255,0.25); color: #fff; }
+.btn-outline:hover { border-color: var(--accent); color: var(--accent); }
   /* ── FOOTER ── */
   footer { background: var(--dark2); color: rgba(255,255,255,0.4); font-size: 0.78rem; display: flex; justify-content: space-between; padding: 1.5rem 5rem; flex-wrap: wrap; gap: 0.5rem; }
-
   @media (max-width: 768px) {
     nav { padding: 1rem 1.5rem; }
-    .nav-links { gap: 1rem; }
+.nav-links { gap: 1rem; }
     section { padding: 3rem 1.5rem; }
-    .hero { padding: 7rem 1.5rem 3rem; }
-    .about-grid, .skills-grid, .cs-tabs, .roadmap, .issues-grid, .strengths-grid, .projects-grid, .shorts-grid, .edu-grid, .action-grid { grid-template-columns: 1fr; }
-    .cs-kpis, .kpi-row { grid-template-columns: repeat(2,1fr); }
+.hero { padding: 7rem 1.5rem 3rem; }
+.about-grid, .skills-grid, .cs-tabs, .roadmap, .issues-grid, .strengths-grid, .projects-grid, .shorts-grid, .edu-grid, .action-grid, .social-grid { grid-template-columns: 1fr; }
+.cs-kpis, .kpi-row { grid-template-columns: repeat(2,1fr); }
     footer { padding: 1.5rem; flex-direction: column; }
-  }
+}
 </style>
 </head>
 <body>
-
 <!-- NAV -->
 <nav>
   <span class="nav-name">Aurobindo Nayagi S</span>
@@ -253,40 +259,38 @@
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
     <a href="#experience">Experience</a>
+    <a href="#social">Content &amp; Social</a>
     <a href="#casestudy">Case Studies</a>
     <a href="#projects">Projects</a>
     <a href="#ads">Ads</a>
     <a href="#education">Education</a>
   </div>
 </nav>
-
 <!-- HERO -->
 <div class="hero">
-  <div class="hero-badge">✦ Digital Marketing Portfolio</div>
-  <h1>Where <em>Data Meets</em><br/>Marketing Strategy</h1>
-  <p>Results-driven digital marketing professional combining analytical rigor with creative strategy to drive measurable business growth.</p>
+  <div class="hero-badge">✦ Content &amp; Social Media Marketing</div>
+  <h1>Where <em>Strategy Meets</em><br/>Storytelling</h1>
+  <p>Social-media-first digital marketer who plans content calendars, writes hooks and captions, runs shoots, and backs every idea with performance data.</p>
   <div class="hero-pills">
-    <div class="pill"><strong>SEO + Analytics</strong>Dual-skill advantage: organic growth backed by data</div>
-    <div class="pill"><strong>3+ Tools</strong>Power BI · SQL · Python — performance dashboards that inform decisions</div>
-    <div class="pill"><strong>Live Blog</strong>Namma Kitchen — real SEO project with indexed pages &amp; tracked keywords</div>
+    <div class="pill"><strong>Multi-Brand Content</strong>Calendars, captions, hooks &amp; Reels across brand accounts</div>
+    <div class="pill"><strong>Bilingual</strong>Tamil &amp; English — scripts, captions, client &amp; on-site communication</div>
+    <div class="pill"><strong>Data-Backed</strong>GA4, Meta Ads &amp; SQL/Power BI to track what actually performs</div>
   </div>
   <div class="hero-btns">
     <a href="mailto:aurobindonayagi@gmail.com" class="btn btn-accent">Get In Touch</a>
-    <a href="#casestudy" class="btn btn-ghost">View Case Study</a>
+    <a href="#social" class="btn btn-ghost">See Content Work</a>
   </div>
 </div>
-
 <hr class="divider"/>
-
 <!-- ABOUT -->
 <section id="about">
   <div class="section-label">About Me</div>
-  <h2 class="section-title">The Analyst Who Thinks Like a Marketer</h2>
+  <h2 class="section-title">The Storyteller Who Thinks in Data</h2>
   <div class="about-grid">
     <div class="about-body">
-      <blockquote class="about-quote">"I bring the analytical rigor of a data analyst to the creativity of digital marketing."</blockquote>
-      <p>I'm Aurobindo Nayagi S — an MCA candidate at SRM Institute of Technology, Chennai, with a strong foundation in data analytics and a genuine passion for digital marketing. I don't just run campaigns; I instrument them, measure them, and optimize based on evidence.</p>
-      <p>My background in SQL, Python, and Power BI means I can build dashboards, read performance data, and communicate with developers — bridging the technical and creative sides of marketing.</p>
+      <blockquote class="about-quote">"I bring the analytical rigor of a data analyst to the creativity of social media."</blockquote>
+      <p>I'm Aurobindo Nayagi S — a digital marketer who plans content calendars, writes captions and hooks, and runs on-site shoots for brand social media accounts, currently at InteriorWorkz in Chennai. I think in content pillars and posting cadence first, then use data to prove what worked.</p>
+      <p>My background in SQL, Python, and Power BI means I can build dashboards, read performance data, and communicate with developers — bridging the technical and creative sides of marketing. I work comfortably in both Tamil and English, across client conversations and on-set direction.</p>
     </div>
     <div class="about-panel">
       <h4>Contact &amp; Links</h4>
@@ -303,45 +307,40 @@
     </div>
   </div>
 </section>
-
 <hr class="divider"/>
-
 <!-- SKILLS -->
 <section id="skills">
   <div class="section-label">Core Competencies</div>
   <h2 class="section-title">Skills &amp; Tools</h2>
-  <p style="color:var(--muted);margin-bottom:2rem;">A rare combination of marketing know-how and data engineering depth.</p>
+  <p style="color:var(--muted);margin-bottom:2rem;">Content strategy and creative execution, backed by real analytics depth.</p>
   <div class="skills-grid">
+    <div class="skill-card">
+      <h4>Content &amp; Social Media</h4>
+      <div class="skill-tags">
+        <span class="tag">Content Calendars</span><span class="tag">Captions &amp; Hooks</span><span class="tag">Reel Concepts</span><span class="tag">Video Scripts</span><span class="tag">On-Site Shoots</span><span class="tag">Instagram &amp; Facebook</span><span class="tag">Trend Research</span>
+      </div>
+    </div>
     <div class="skill-card">
       <h4>Digital Marketing</h4>
       <div class="skill-tags">
-        <span class="tag">SEO</span><span class="tag">Keyword Research</span><span class="tag">On-Page Optimization</span><span class="tag">Content Marketing</span><span class="tag">Social Media Marketing</span><span class="tag">Google Ads</span><span class="tag">Meta Ads</span><span class="tag">Campaign Tracking</span>
+        <span class="tag">SEO</span><span class="tag">Keyword Research</span><span class="tag">Content Marketing</span><span class="tag">Google Ads</span><span class="tag">Meta Ads</span><span class="tag">Campaign Tracking</span><span class="tag">Canva</span>
       </div>
     </div>
     <div class="skill-card">
       <h4>Analytics &amp; Tools</h4>
       <div class="skill-tags">
-        <span class="tag">Google Analytics GA4</span><span class="tag">Google Search Console</span><span class="tag">Power BI</span><span class="tag">MS Excel</span><span class="tag">Dashboard Reporting</span><span class="tag">Performance Tracking</span><span class="tag">Canva</span>
-      </div>
-    </div>
-    <div class="skill-card">
-      <h4>Technical</h4>
-      <div class="skill-tags">
-        <span class="tag">SQL</span><span class="tag">Python</span><span class="tag">CTEs &amp; Window Functions</span><span class="tag">Data Cleaning</span><span class="tag">GA4 Implementation</span><span class="tag">Ad Tracking Setup</span>
+        <span class="tag">Google Analytics GA4</span><span class="tag">Google Search Console</span><span class="tag">Power BI</span><span class="tag">MS Excel</span><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Performance Tracking</span>
       </div>
     </div>
   </div>
 </section>
-
 <hr class="divider"/>
-
 <!-- EXPERIENCE -->
 <section id="experience">
   <div class="section-label">Professional Background</div>
   <h2 class="section-title">Work Experience</h2>
-  <p style="color:var(--muted);margin-bottom:2rem;">Hands-on marketing and analytics work delivering measurable results.</p>
+  <p style="color:var(--muted);margin-bottom:2rem;">Hands-on content planning, shoots, and campaign execution.</p>
   <div class="exp-list">
-
     <!-- InteriorWorkz — CURRENT -->
     <div class="exp-card current">
       <div class="exp-header">
@@ -353,12 +352,12 @@
         <span class="exp-date">MAY 2026 — PRESENT</span>
       </div>
       <ul class="exp-bullets">
+        <li>Plan and manage the monthly content calendar and publishing schedule for the brand's Instagram and Facebook, covering post concepts, captions, hooks, and site-visit video content.</li>
+        <li>Attend client site shoots to plan and direct on-site content — before/after reveals, project walkthroughs, and client-journey videos.</li>
         <li>Wrote full ad scripts and end-to-end ad content for Instagram campaigns — from concept and hook to CTA — driving direct lead generation for the brand.</li>
         <li>Conceived and pitched a <strong>Spin Wheel ad campaign</strong> with promotional offers, which was implemented and contributed to a significant uptick in lead volume.</li>
-        <li>Developed and managed offer-based ad creatives (discount offers, limited-time deals) that converted viewers into enquiries and qualified leads.</li>
         <li>Ran a <strong>Meta Ads leads campaign</strong> at ₹800/day budget, achieving an average <strong>cost per lead of just ₹40</strong> — well below industry benchmarks for the interior design category.</li>
-        <li>Scaled Instagram reach to 243K+ views in 30 days with 83.5% from non-followers and 107,814 accounts reached — up 145% month-on-month.</li>
-        <li>Grew page followers from 2,000 to 2,259, adding 769 followers in May alone through organic content and paid ad strategy.</li>
+        <li>Scaled Instagram reach to 243K+ views in 30 days with 83.5% from non-followers and 107,814 accounts reached — up 145% month-on-month, growing followers from 2,000 to 2,259.</li>
       </ul>
       <div class="exp-kpis">
         <div class="kpi"><span class="kpi-val">₹40</span><span class="kpi-label">Cost Per Lead</span></div>
@@ -367,7 +366,6 @@
         <div class="kpi"><span class="kpi-val">+769</span><span class="kpi-label">Followers in May</span></div>
       </div>
     </div>
-
     <!-- IIMaspirant -->
     <div class="exp-card">
       <div class="exp-header">
@@ -383,7 +381,6 @@
         <li>Created content aligned with the brand voice targeting CAT/MBA aspirants across reels, carousels, and static posts.</li>
       </ul>
     </div>
-
     <!-- ITFlex -->
     <div class="exp-card">
       <div class="exp-header">
@@ -395,19 +392,61 @@
       </div>
       <ul class="exp-bullets">
         <li>Analyzed website and user data to support business and development teams using SQL and Python.</li>
-        <li>Cleaned and structured data from various sources, including Google Analytics and internal databases.</li>
         <li>Developed dashboards and visual reports using Excel and Power BI, improving visibility into user behavior and conversion trends.</li>
-        <li>Collaborated with web developers to track and analyze form submissions, page visits, and session durations.</li>
         <li>Wrote and optimized complex SQL queries (joins, CTEs, window functions) to generate weekly performance insights.</li>
-        <li>Presented actionable insights that contributed to UI improvements and increased user engagement.</li>
       </ul>
     </div>
-
   </div>
 </section>
-
 <hr class="divider"/>
-
+<!-- SOCIAL MEDIA CONTENT -->
+<section id="social">
+  <div class="section-label">What I Actually Do Day-To-Day</div>
+  <h2 class="section-title">Content &amp; Social Media Work</h2>
+  <p style="color:var(--muted);margin-bottom:2rem;">Planning, writing, shooting, and publishing — the full content loop, brand by brand.</p>
+  <div class="social-grid">
+    <div class="social-card">
+      <div class="social-card-icon">🗓️</div>
+      <h4>Content Calendars &amp; Strategy</h4>
+      <p>Plan monthly content calendars in Google Sheets — post types, themes, and publishing cadence — tailored to each brand's identity and audience.</p>
+      <ul>
+        <li>Content pillars mapped to brand voice</li>
+        <li>Publishing schedule across Instagram &amp; Facebook</li>
+        <li>Trend, competitor &amp; creator research feeding ideas</li>
+      </ul>
+    </div>
+    <div class="social-card">
+      <div class="social-card-icon">✍️</div>
+      <h4>Captions, Hooks &amp; Scripts</h4>
+      <p>Write end-to-end ad and organic content — concept, hook, script, and CTA — for Reels and static posts.</p>
+      <ul>
+        <li>Ad scripts from concept to CTA</li>
+        <li>Reel &amp; video concept development</li>
+        <li>Offer-led captions that convert to enquiries</li>
+      </ul>
+    </div>
+    <div class="social-card">
+      <div class="social-card-icon">🎬</div>
+      <h4>On-Site Shoots &amp; Coordination</h4>
+      <p>Attend client site shoots to plan and direct content on the spot, then coordinate with editors on delivery.</p>
+      <ul>
+        <li>Site-visit &amp; client-journey video series</li>
+        <li>On-site content direction and planning</li>
+        <li>Coordination with designers &amp; video editors</li>
+      </ul>
+    </div>
+    <div class="social-card">
+      <div class="social-card-icon">🗣️</div>
+      <h4>Bilingual Communication</h4>
+      <p>Comfortable writing and speaking in both Tamil and English — for captions, on-site direction, and client conversations.</p>
+      <div class="lang-badges">
+        <span class="lang-badge">தமிழ் Tamil</span>
+        <span class="lang-badge">English</span>
+      </div>
+    </div>
+  </div>
+</section>
+<hr class="divider"/>
 <!-- NUVOCOTTO CASE STUDY -->
 <section id="casestudy">
   <div class="section-label">Featured Case Study</div>
@@ -515,9 +554,7 @@
     <div class="kpi-box"><span class="kpi-box-val">&lt;₹500</span><span class="kpi-box-label">Cost Per Lead Target</span></div>
   </div>
 </section>
-
 <hr class="divider"/>
-
 <!-- GRINDHAUS AUDIT -->
 <section id="grindhaus">
   <div class="section-label">Live Brand Audit · March 2026</div>
@@ -608,9 +645,7 @@
   <p style="color:var(--muted);font-size:0.83rem;margin-top:1.25rem;font-style:italic;">Grindhaus has all the ingredients of a breakout D2C brand — a compelling story, genuinely differentiated products, and a loyal early customer base. A focused 90-day content, SEO, and social media strategy could significantly increase organic traffic and accelerate the path to 10,000+ jars sold.</p>
   <p style="color:var(--muted2);font-size:0.78rem;margin-top:0.75rem;"><em>Report prepared by Aurobindo Nayagi S · aurobindonayagi@gmail.com · +91-72997-66900</em></p>
 </section>
-
 <hr class="divider"/>
-
 <!-- PROJECTS -->
 <section id="projects">
   <div class="section-label">Real Work, Real Results</div>
@@ -677,7 +712,6 @@
         </div>
       </div>
     </div>
-
     <div class="project-card">
       <div class="project-card-header">
         <h3>Website Analytics &amp; Performance Analysis</h3>
@@ -693,9 +727,7 @@
     </div>
   </div>
 </section>
-
 <hr class="divider"/>
-
 <!-- GRINDHAUS ARTICLE -->
 <section>
   <div class="section-label">Content Marketing · Published Work</div>
@@ -718,9 +750,7 @@
     </div>
   </div>
 </section>
-
 <hr class="divider"/>
-
 <!-- ADS -->
 <section id="ads">
   <div class="section-label">Creative Advertising · Canva + YouTube Shorts</div>
@@ -769,9 +799,7 @@
     <span>All three ads were designed and produced entirely in <strong>Canva</strong> — demonstrating proficiency in short-form video ad creation, brand-consistent visual design, and social media content production.</span>
   </div>
 </section>
-
 <hr class="divider"/>
-
 <!-- EDUCATION -->
 <section id="education">
   <div class="section-label">Academic Background</div>
@@ -791,31 +819,29 @@
   </div>
   <div class="section-label" style="margin-bottom:1rem;">Certifications</div>
   <div class="cert-row">
+    <div class="cert"><strong>Meta Social Media Marketing</strong> <span>Coursera</span></div>
     <div class="cert"><strong>Advanced Digital Marketing Course</strong> <span>FITA Academy (Completed)</span></div>
+    <div class="cert"><strong>HubSpot Content Marketing Certification</strong> <span>HubSpot Academy</span></div>
     <div class="cert"><strong>Google Analytics (GA4) Certification</strong> <span>Google Skillshop</span></div>
     <div class="cert"><strong>Excel Essential Training</strong> <span>LinkedIn</span></div>
     <div class="cert"><strong>Business Analysis &amp; Process Management</strong> <span>Coursera</span></div>
     <div class="cert"><strong>SQL Essential Training</strong> <span>LinkedIn</span></div>
   </div>
 </section>
-
 <hr class="divider"/>
-
 <!-- CONTACT -->
 <section id="contact">
   <div class="section-label">Let's Work Together</div>
-  <h2>Open to digital marketing roles<br/>&amp; freelance projects.</h2>
-  <p>I'm actively looking for full-time opportunities where I can combine data skills with creative strategy. Let's connect.</p>
+  <h2>Open to social media &amp; content roles<br/>&amp; freelance projects.</h2>
+  <p>I'm actively looking for full-time opportunities where I can plan content, run shoots, and grow brand social accounts. Let's connect.</p>
   <div class="contact-btns">
     <a href="mailto:aurobindonayagi@gmail.com" class="btn btn-primary">Send an Email</a>
     <a href="https://nammakitchen2026.blogspot.com/" target="_blank" class="btn btn-outline">Visit My Blog</a>
   </div>
 </section>
-
 <footer>
   <span>Aurobindo Nayagi S · Digital Marketing Portfolio · Chennai, India</span>
   <span>aurobindonayagi@gmail.com · +91-72997-66900</span>
 </footer>
-
 </body>
 </html>
